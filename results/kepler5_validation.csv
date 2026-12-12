@@ -1,0 +1,2 @@
+target,detected_period_days,reference_period_days,period_error_percent,detected_epoch_bkjd,reference_epoch_bkjd,matched_cycle,epoch_difference_minutes,detected_duration_hours,reference_duration_hours,duration_error_percent,detected_depth_ppm,reference_depth_ppm,depth_error_percent
+KIC 8191672,3.5484524226211307,3.548465446,0.0003670143916374958,172.58039652295412,122.9014315,14,0.6462416939575633,4.128,4.56904,9.65279358464798,6556.546896977599,7251.5,9.583577232605677
